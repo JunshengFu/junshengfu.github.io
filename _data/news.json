@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12",
+    "text": "SceneLM is accepted to ICLR 2027. It is a vision-language model that maintains an open-vocabulary 3D object map entirely in plain text.",
+    "url": "https://goldengait.github.io/scenelm/",
+    "link_text": "SceneLM"
+  },
+  {
     "date": "2026-11",
     "text": "Host joint Master Thesis projects together with University of Cambridge, TUM, and KTH in the topics of 3D grounded world model."
   },
